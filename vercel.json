@@ -3,17 +3,17 @@
   "outputDirectory": "dist",
   "framework": "vite",
   "env": {
-    "VITE_API_URL": "https://fundus-backend-production.up.railway.app"
+    "VITE_API_URL": "https://retinal-ai-backend.onrender.com"
   },
   "build": {
     "env": {
-      "VITE_API_URL": "https://fundus-backend-production.up.railway.app"
+      "VITE_API_URL": "https://retinal-ai-backend.onrender.com"
     }
   },
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://fundus-backend-production.up.railway.app/api/$1"
+      "destination": "https://retinal-ai-backend.onrender.com/api/$1"
     }
   ]
 }
